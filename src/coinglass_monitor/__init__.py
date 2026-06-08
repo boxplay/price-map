@@ -1,0 +1,2 @@
+"""Coinglass monitor MVP package."""
+
